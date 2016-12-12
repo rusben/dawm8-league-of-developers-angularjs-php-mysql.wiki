@@ -11,7 +11,7 @@ A team can play a match versus another team.
 Two teams play a match in a date, the match consists in a coding battle in a language.
 
 **Diagram-001**
-![](http://wiki.rusben.com/images/a/a1/League-of-developers-diagram-001.png)
+![](http://wiki.rusben.com/images/a/a1/League-of-developers-diagram-002.png)
 
 The language is initially a text but will be represented in a table in future versions.
 
